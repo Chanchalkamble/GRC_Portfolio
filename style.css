@@ -1,0 +1,1457 @@
+/* Importing Poppins font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+/* Universal styles for all elements */
+*{
+    margin:0; /* Removes default margin */
+    padding:0; /* Removes default padding */
+    box-sizing: border-box; /* Ensures consistent box sizing across all elements */
+    font-family: 'Poppins', sans-serif; /* Sets the font family to Poppins */
+    text-decoration: none; /* Removes underlines from links */
+    scroll-behavior: smooth; /* Enables smooth scrolling */
+}
+
+/* Body styling */
+body{
+    width:100%; /* Full width */
+    height:auto; /* Auto height */
+    background-color: black; /* Black background */
+    overflow-x: hidden; /* Prevents horizontal scrolling */
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar{
+    width:10px; /* Defines the width of the scrollbar */
+}
+
+::-webkit-scrollbar-track{
+    background: #f1f1f1; /* Light background for the scrollbar track */
+}
+
+::-webkit-scrollbar-thumb{
+    background: #D4AF37; /* Blue color for the scrollbar thumb */
+    border-radius: 12px; /* Rounds the scrollbar thumb */
+    transition: all 0.3s ease; /* Smooth transition for thumb hover */
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background: #D4AF37; /* Thumb color when hovered */
+}
+
+/* Navbar styling */
+.nav{
+    width:100%; /* Full width of the navbar */
+    height:10vh; /* 10% of the viewport height */
+    position: sticky; /* Keeps the navbar at the top of the page */
+    top:0; /* Positions the navbar at the top of the viewport */
+}
+
+/* Navbar container styling */
+.nav-container{
+    width:100%; /* Full width */
+    height: 100%; /* Full height */
+    display:flex; /* Uses flexbox layout */
+    justify-content: space-around; /* Distributes items evenly */
+    align-items: center; /* Centers items vertically */
+}
+
+
+
+/* Logo styling */
+.logo{
+    color:white; /* White color for the logo */
+    font-size: 2rem; /* Font size of 2rem */
+    font-weight: bold; /* Bold font weight */
+}
+
+/* Logo span styling */
+.logo span{
+    color: #D4AF37; /* Blue color for the span inside the logo */
+    text-shadow: 0 0 10px #D4AF37; /* Blue glow effect around the text */
+}
+
+/* Hamburger and cancel icon styles */
+.hamburg, .cancel{
+    cursor: pointer; /* Changes the cursor to a pointer (clickable) */
+    position: absolute; /* Positions the icons absolutely */
+    right: 15px; /* 15px from the right */
+    top:10px; /* 10px from the top */
+    color:white; /* White color for the icons */
+    opacity:0; /* Initially makes the icons invisible */
+    pointer-events: none; /* Disables interactions with these icons when invisible */
+    font-size: clamp(2rem, 0.5rem + 3vw, 3rem); /* Font size adjusts with viewport width (responsive size) */
+}
+
+/* Navigation links container styling */
+.nav-container .links{
+    display:flex; /* Flexbox for layout */
+    margin-top: 10px; /* Adds top margin */
+}
+
+/* Individual navigation link styling */
+.nav-container .links a{
+    position: relative; /* Relative positioning for the pseudo-element */
+    font-size: 1.3rem; /* Font size for the links */
+    color:white; /* White color for links */
+    margin:0 20px; /* Adds horizontal margin between links */
+    margin-top:10px; /* Adds top margin */
+    text-decoration: none; /* Removes underline from links */
+    font-weight: 550; /* Slightly bold font weight */
+    transition: 0.3s linear; /* Smooth transition on hover */
+}
+
+/* Underline effect on links */
+.nav-container .links a::before{
+    position: absolute; /* Absolute positioning */
+    content:""; /* Empty content to create the line */
+    bottom:-3px; /* Positions the line slightly below the text */
+    left:0; /* Aligns it to the left edge of the link */
+    width:0; /* Initially set width to 0 */
+    height:3px; /* 3px height for the underline */
+    background-color: #D4AF37; /* Blue color for the underline */
+    transition: 0.2s linear; /* Smooth transition for width expansion */
+}
+
+/* Underline effect on link hover */
+.nav-container .links a:hover::before{
+    width:100%; /* Expands the underline to full width on hover */
+}
+
+/* Change link color on hover */
+.nav-container .links a:hover{
+    color:#D4AF37; /* Changes link color to blue on hover */
+}
+
+/* Dropdown menu styling */
+.dropdown{
+    z-index: 100%; /* Ensures dropdown is above other elements */
+    position: absolute; /* Positions the dropdown absolutely */
+    top:0; /* Aligns it to the top of the parent element */
+    display: none; /* Hides the dropdown by default */
+    transform:translateY(-500px); /* Initially moves the dropdown out of view */
+    width:100%; /* Full width of the dropdown */
+    height:auto; /* Automatic height */
+    backdrop-filter: blur(4px) brightness(40%); /* Adds blur and darkens the background */
+    box-shadow: 0 0 20px black; /* Adds shadow around the dropdown */
+    transition:0.2s linear; /* Smooth transition for dropdown appearance */
+}
+
+/* Dropdown links styling */
+.dropdown .links a{
+    display:none; /* Hides the links inside the dropdown */
+    color:white; /* White color for links */
+    text-decoration: none; /* Removes underline */
+    justify-content: center; /* Centers the links horizontally */
+    padding: 15px 0; /* Adds padding around the links */
+    align-items: center; /* Centers links vertically */
+    transition: 0.2s linear; /* Smooth transition for hover effect */
+}
+
+/* Hover effect for dropdown links */
+.dropdown .links a:hover{
+    background-color: #D4AF37; /* Blue background on hover */
+}
+
+
+/* Section styling */
+section{
+    width:100%; /* Full width for the section */
+    min-height: 95vh; /* Minimum height set to 95% of the viewport height */
+}
+
+/* Main container inside section */
+section .main-container{
+    display:flex; /* Flexbox layout */
+    justify-content: space-between; /* Distributes items with space between */
+    align-items: center; /* Vertically aligns items in the center */
+}
+
+/* Styling for the image container */
+.main-container .image{
+    position: relative; /* Relative positioning */
+    left:20px; /* 20px from the left */
+    top:20px; /* 20px from the top */
+    width: 500px; /* Set image container width */
+    height: 80vh; /* Set height to 80% of viewport height */
+    margin-top: 20px; /* Adds space from the top */
+    border-radius: 50%; /* Makes the image container circular */
+    overflow: hidden; /* Hides anything outside the circular area */
+    box-shadow: 0 0 40px 10px #D4AF37, 0 0 50px #D4AF37; /* Blue glowing shadow around the image */
+}
+
+/* Styling for the image inside the container */
+.main-container .image img{
+    width:100%; /* Ensures the image fills the container width */
+    scale:0.9; /* Slightly reduces the image size */
+}
+
+/* Hover effect for the image */
+.main-container .image:hover{
+    animation: animate 1.5s ease-in-out infinite; /* Animates the image on hover */
+}
+
+/* Keyframe animation for image scale effect */
+@keyframes animate{
+    0%{
+        scale:1; /* Original size */
+    }
+    50%{
+        scale:1.05; /* Slightly enlarges the image */
+    }
+    100%{
+        scale:1; /* Resets back to original size */
+    }
+}
+
+/* Content container styling */
+.main-container .content{
+    color:white; /* White text color */
+    width: 40%; /* Sets the content width to 40% of the container */
+    font-size: x-large; /* Larger font size for the content */
+}
+
+/* Styling for the main heading */
+.content h1{
+    font-size: clamp(1rem, 1rem + 5vw, 1.8rem); /* Font size adjusts with viewport width */
+}
+
+/* Styling for span inside the heading */
+.content h1 span{
+    color:#D4AF37; /* Blue color for the span text */
+    text-shadow: 0 0 10px #D4AF37; /* Blue glow effect around the span text */
+}
+
+/* Typewriter effect text styling */
+.content.typewriter{
+    font-size: clamp(1rem, 1rem + 5vw ,2.5rem); /* Responsive font size */
+    font-weight: 600; /* Slightly bold font weight */
+}
+
+/* Styling for typewriter text */
+.content .typewriter-text{
+    color:#D4AF37; /* Blue color for the typewriter text */
+    text-shadow: 0 0 10px #077b32; /* Green glow effect around the typewriter text */
+}
+
+/* Paragraph text styling */
+.content p{
+    font-size: clamp(0.4rem , 0.2rem + 9vh, 1rem); /* Responsive font size */
+    margin:10px 0; /* Vertical margin for spacing */
+    color:white; /* White text color */
+}
+
+/* Social media link icons styling */
+.social-links i{
+    display:inline-flex; /* Flexbox layout */
+    justify-content: center; /* Centers the icon horizontally */
+    align-items: center; /* Centers the icon vertically */
+    width:3rem; /* Set width for the icons */
+    height:3rem; /* Set height for the icons */
+    background-color: transparent; /* Transparent background */
+    border: 0.2rem solid #D4AF37; /* Blue border around the icon */
+    border-radius: 50%; /* Makes the icon circular */
+    color:#D4AF37; /* Blue color for the icon */
+    margin: 5px 15px; /* Adds space between icons */
+    font-size: 1.5rem; /* Icon font size */
+    transition: 0.2s linear; /* Smooth transition effect on hover */
+}
+
+
+
+/* Hover effect for social media icons */
+.social-links i:hover{
+    scale:1.3; /* Increases the size of the icon */
+    color:white; /* Changes text color to white */
+    background-color: #D4AF37; /* Changes the background color to blue */
+    filter: drop-shadow(0 0 10px #D4AF37); /* Adds a glowing shadow effect */
+}
+
+/* Button styling in the content section */
+.content button{
+    width:50%; /* Set width of the button to 50% of the container */
+    height:8vh; /* Button height is 8% of the viewport height */
+    font-size:100%; /* Standard font size */
+    margin:30px 0; /* Adds vertical margin */
+    background-color: #D4AF37; /* Blue background color */
+    color:white; /* White text color */
+    border:none; /* No border */
+    outline:none; /* No outline */
+    font-weight: 700; /* Bold font weight */
+    border-radius: 5px; /* Rounded corners */
+    transition:0.2s linear; /* Smooth transition for hover effects */
+}
+
+/* Hover effect for button */
+.content button:hover{
+    scale:1.1; /* Increases the button size on hover */
+    color: #D4AF37; /* Changes text color to blue */
+    border:2px solid #D4AF37; /* Adds a blue border */
+    background-color: transparent; /* Makes the background transparent */
+    font-weight: 700; /* Keeps the font bold */
+    box-shadow: 0 0 40px #D4AF37; /* Adds a glowing shadow effect */
+}
+
+/* Title styling for various sections */
+section .title,
+.skills .title,
+.project .title {
+    display: flex; /* Flexbox layout */
+    justify-content: center; /* Centers title horizontally */
+    align-items: center; /* Centers title vertically */
+    text-align: center; /* Aligns text in the center */
+}
+
+/* About page content */
+section .content{
+    margin: 0px auto; /* Centers the content */
+    width: 80%; /* Sets the content width to 80% of the container */
+    font-family: 'Poppins', sans-serif; /* Uses Poppins font */
+}
+
+/* Styling for about details section */
+.about .about-details{
+    display: flex; /* Flexbox layout for the left and right sections */
+    justify-content: space-between; /* Spreads left and right sections */
+}
+
+/* Section title specific styles */
+section.title{
+    display: flex; /* Flexbox layout */
+    justify-content: center; /* Centers title horizontally */
+    margin-bottom: 40px; /* Adds space below the title */
+    margin-top: 500px; /* Adds space above the title */
+}
+
+/* Styling for span inside section title */
+section .title span{
+    color:white; /* White text color */
+    font-size: 30px; /* Font size */
+    font-weight: 600; /* Semi-bold text */
+    position: relative; /* Relative positioning for the pseudo-elements */
+    padding-bottom: 8px; /* Adds space at the bottom of the text */
+    text-align: center; /* Centers the text */
+}
+
+/* Decorative lines before and after the section title */
+section .title span::before, section .title span::after{
+    content:""; /* Empty content for the lines */
+    position: absolute; /* Absolute positioning to place the lines */
+    height: 3px; /* Height of the lines */
+    width: 100%; /* Full width for the before line */
+    background: #9F1239; /* Red color for the lines */
+    left: 0;
+    bottom: 0;
+}
+
+/* Second decorative line with reduced width */
+section .title span::after{
+    bottom: -7px; /* Slightly lower position */
+    width: 70%; /* Reduced width for the after line */
+    left: 50%; /* Centered horizontally */
+    transform: translateX(-50%); /* Centers it exactly */
+}
+
+/* Left side of the about details (image section) */
+.about .about-details .left{
+    width: 45%; /* Takes 45% of the width */
+}
+
+/* Styling for the image inside the left section */
+.about .left img{
+    height: 400px; /* Image height */
+    width: 400px; /* Image width */
+    object-fit: cover; /* Makes sure the image covers the area */
+    border-radius: 5px 50%; /* Rounded corners for a unique effect */
+    position: relative; /* Allows positioning relative to the container */
+    box-shadow: 0 0 20px 5px #D4AF37, 0 0 40px 10px #D4AF37; /* Glowing blue shadow around the image */
+}
+
+/* Right section of the about details (text content) */
+.about-details .right{
+    width: 55%; /* Takes 55% of the width */
+}
+
+/* Styling for span inside text */
+.right p span{
+    color: #D4AF37; /* Blue color for the span text */
+}
+
+/* Flex container for experience section */
+.about-details .right .exp-area{
+    display: flex; /* Flexbox layout */
+    flex-direction: column; /* Stacks the experience items vertically */
+    align-items: start; /* Aligns the items to the start */
+    color: white; /* White text color */
+}
+
+/* Font size for experience section */
+.exp-area .exp{
+    font-size: 1.2rem; /* Font size for experience text */
+}
+
+/* Section for topic titles */
+section .topic{
+    color:white; /* White text color */
+    font-size: 25px; /* Font size */
+    font-weight: 500; /* Semi-bold text weight */
+    margin-bottom: 10px; /* Adds space below the topic */
+}
+
+/* Styling for the paragraph in the right section */
+.about-details .right p{
+    text-align: justify; /* Justifies the paragraph text */
+    color:white; /* White text color */
+}
+
+/* Button styling in section */
+section .button{
+    margin: 20px 0; /* Adds vertical space */
+}
+
+/* Button inside section */
+section .button a{
+    outline:none; /* Removes outline */
+    width: fit-content; /* Adjusts the width of the button based on content */
+    border-radius: 10px; /* Rounded corners for the button */
+    padding: 15px 40px; /* Adds padding inside the button */
+    border-radius: 4px; /* Rounded corners */
+    font-size: 100%; /* Standard font size */
+    font-weight: 400; /* Regular font weight */
+    background: #D4AF37; /* Blue background */
+    color: #fff; /* White text color */
+    border: 2px solid transparent; /* Transparent border */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: all 0.4s ease; /* Smooth transition effect */
+    text-decoration: none;
+    transition:0.2s linear; 
+}
+
+/* Hover effect for section button */
+section .button a:hover{
+    border-color: #D4AF37; 
+    /* Changes border color to blue */
+    background-color:transparent;/* Changes background to white */
+    color: #D4AF37; /* Changes text color to blue */
+    font-weight: bolder;box-shadow: 0 0 40px #D4AF37;
+}
+
+/* Skills section background color */
+.skills{
+    background: black; /* Black background */
+}
+
+
+.skills.content{
+    padding:40px 0;
+}
+.skills .skills-details{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+
+
+/* Styling for experience section in skills details */
+.skills .skills-details .experience{
+    display: flex; /* Flexbox layout for horizontal alignment */
+    align-items: center; /* Vertically centers items */
+    margin: 0 10px; /* Adds horizontal margin */
+}
+
+/* Number styling inside experience section */
+.skills-details .experience .num{
+    color: white; /* White text color */
+    font-size: 80px; /* Large font size for the number */
+}
+
+.skills-details .experience .exp{
+    color: white;
+    margin-left:20px;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0 6px;
+}
+/* Title span styling in skills section */
+.skills .title span {
+    position: relative; /* Allows positioning for the pseudo-elements */
+    display: inline-block; /* Makes it behave like a block element */
+    color: white; /* White text color */
+    font-size: 30px; /* Font size */
+    font-weight: 600; /* Semi-bold font weight */
+    margin-bottom: 20px; /* Adds space below the title */
+    text-transform: uppercase; /* Makes the text uppercase */
+}
+
+/* Decorative lines before and after the skills section title */
+.skills.title span::before, .skills .title span::after{
+    content:""; /* Empty content for the lines */
+    position: absolute; /* Absolute positioning for the lines */
+    height: 3px; /* Height of the lines */
+    width: 100%; /* Full width for the before line */
+    background: #9F1239; /* Red color for the lines */
+    left: 0;
+    bottom: 0;
+}
+
+/* Second line below the title with reduced width */
+.skills .title span::after{
+    bottom: -7px; /* Lower position */
+    width: 70%; /* Reduced width for the after line */
+    left: 50%; /* Centers the line horizontally */
+    transform: translateX(-50%); /* Ensures it's exactly centered */
+}
+
+/* Text styling inside the skills details section */
+.skills-details .text{
+    width: 50%; /* Takes up half the width */
+}
+
+/* Paragraph text styling inside the skills details section */
+.skills-details p{
+    color: white; /* White text color */
+    text-align: justify; /* Justifies the paragraph text */
+}
+
+/* Experience section in skills details */
+.skills .skills-details .experience{
+    display: flex; /* Flexbox layout */
+    align-items: center; /* Centers items vertically */
+    margin: 0 10px; /* Adds horizontal margin */
+    margin-left: 100px;
+}
+
+/* Experience number styling */
+.skills-details .experience .num{
+    color: white; /* White text color */
+    font-size: 80px; /* Large font size */
+    position: absolute;
+    left:80px;
+}
+
+/* Experience text styling */
+.skills-details .experience .exp{
+    color: white; /* White text color */
+  margin-left:20px;
+  /* Adds space to the left */ 
+    font-size: 18px; /* Font size */
+    font-weight: 500; /* Semi-bold font weight */
+    margin: 0 9px; /* Horizontal margin */
+     margin-top:180px; 
+}
+
+/* Box container in skills details section */
+.skills-details .boxes{
+    width: 45%; /* Takes 45% of the width */
+    display: flex; /* Flexbox layout for the boxes */
+    flex-wrap: wrap; /* Allows items to wrap to the next line */
+    justify-content: space-between; /* Spreads out the boxes */
+}
+
+/* Individual box styling inside the boxes container */
+.skills-details .box{
+    width: calc(100% / 2 - 20px); /* Ensures each box takes 50% width minus spacing */
+    margin: 20px 0; /* Vertical margin for the boxes */
+}
+
+/* Styling for topic inside each box */
+.skills-details .boxes .topic{
+    font-size: 18px; /* Font size for the topic */
+    color: #D4AF37; /* Blue color for the topic */
+}
+
+/* Styling for percentage inside each box */
+.skills-details .boxes .per{
+    font-size: 60px; /* Large font size for percentage */
+    color: #D4AF37; /* Blue color for the percentage */
+}
+
+/* Project page - boxes container */
+.project .boxes {
+    display: flex; /* Flexbox layout for the boxes */
+    flex-wrap: wrap; /* Allows items to wrap */
+    justify-content: space-between; /* Spreads out the boxes */
+    margin-top: 40px; /* Adds space above the boxes */
+    gap: 20px; /* Adds gap between rows and columns */
+}
+
+/* Individual box styling in the project section */
+.project .boxes .box {
+    flex: 1 1 calc(33.333% - 20px); /* Ensures each box takes 1/3 width with spacing */
+    max-width: calc(33.333% - 20px); /* Prevents exceeding 1/3 width */
+    text-align: center; /* Centers text inside the box */
+    border-radius: 12px; /* Rounded corners for the box */
+    padding: 30px 10px; /* Padding inside the box */
+    box-shadow: 0 0px 10px 2px white; /* Adds a subtle white shadow */
+    cursor: default; /* Default cursor */
+    color: white; /* White text color */
+    border: 1px solid white; /* White border around the box */
+    transition: all 0.4s ease; /* Smooth transition effect */
+}
+
+/* Hover effect for the project box */
+.project .boxes .box:hover {
+    background: #D4AF37; /* Blue background on hover */
+    border: 1px solid #D4AF37; /* Blue border on hover */
+    box-shadow: 0 0 30px 10px #D4AF37; /* Glowing blue shadow */
+    color: #fff; /* White text color on hover */
+}
+
+/* Icon inside each project box */
+.project .boxes .box .icon {
+    height: 50px; /* Icon height */
+    width: 50px; /* Icon width */
+    background-color: #D4AF37; /* Blue background color */
+    border-radius: 50%; /* Circular icon */
+    text-align: center; /* Centers text inside the icon */
+    line-height: 50px; /* Centers text vertically */
+    font-size: 18px; /* Font size for the icon text */
+    color: #fff; /* White icon text */
+    margin: 0 auto 10px auto; /* Centers the icon and adds space below */
+    transition: all 0.4s ease; /* Smooth transition effect */
+}
+
+/* Hover effect for icon inside project box */
+.boxes .box:hover .icon {
+    background-color: #fff; /* White background on hover */
+    color: #D4AF37; /* Blue icon text on hover */
+}
+
+/* Hover effect for project box topic and paragraph */
+.project .boxes .box:hover .topic,
+.project .boxes .box:hover p {
+    color: white; /* White text color on hover */
+    transition: all 0.4s ease; /* Smooth transition effect */
+}
+
+
+
+
+/* Contact page styling */
+.contact {
+    background: black; /* Sets the background color of the contact page */
+}
+
+/* Content area styling for the contact page */
+.contact .content {
+    margin: 0 auto; /* Centers the content horizontally */
+    padding: 30px 0; /* Adds vertical padding */
+    display: flex; /* Flexbox layout for content */
+    flex-direction: column; /* Stacks content vertically */
+    justify-content: center; /* Centers content vertically */
+}
+
+/* Styling for the text block in the contact section */
+.contact .text {
+    width: 80%; /* Takes up 80% of the width */
+    text-align: center; /* Centers the text */
+    margin: auto; /* Centers the block */
+}
+
+/* Container for the contact form */
+.contact-form-container {
+    width: 100%; /* Full width */
+    max-width: 500px; /* Maximum width of the container */
+    padding: 20px; /* Padding inside the container */
+}
+
+/* Contact form styling */
+.contact-form {
+    background-color: transparent; /* Transparent background */
+    padding: 30px; /* Padding inside the form */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* Light shadow around the form */
+    border-radius: 8px; /* Rounded corners for the form */
+}
+
+/* Heading styling in the contact form */
+.contact-form h2 {
+    margin-bottom: 15px; /* Adds space below the heading */
+    font-size: 2rem; /* Font size for the heading */
+    text-align: center; /* Centers the heading */
+    color: #D4AF37; /* Blue color for the heading */
+}
+
+/* Label styling in the contact form */
+.contact-form label {
+    display: block; /* Makes label a block element */
+    color: #D4AF37; /* Blue text color */
+    margin-bottom: 8px; /* Space below the label */
+    font-weight: bold; /* Bold text */
+}
+
+/* Input and textarea styling in the contact form */
+.contact-form input, .contact-form textarea {
+    width: 100%; /* Full width */
+    padding: 10px; /* Padding inside the input/textarea */
+    margin-bottom: 15px; /* Space below the input/textarea */
+    border: 1px solid #ccc; /* Light border around inputs */
+    border-radius: 5px; /* Rounded corners for inputs */
+    font-size: 16px; /* Font size for the text inside the inputs */
+}
+
+/* Focused input/textarea styling */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #9F6BA0; /* Changes the border color on focus */
+    outline: none; /* Removes the outline */
+}
+
+/* Submit button styling */
+.contact-btn {
+    width: 100%; /* Full width for the button */
+    padding: 12px; /* Padding inside the button */
+    background-color: #9F6BA0; /* Purple background color */
+    border: none; /* Removes border */
+    color: white; /* White text color */
+    font-size: 18px; /* Font size */
+    cursor: pointer; /* Pointer cursor on hover */
+    border-radius: 5px; /* Rounded corners for the button */
+    transition: background-color 0.3s ease; /* Smooth background color transition on hover */
+}
+
+/* Hover effect for the submit button */
+.contact-btn:hover {
+    background-color: #9F6BA0; /* Keeps the button color same on hover */
+}
+
+/* Responsive styling for medium screens (max-width: 768px) */
+@media screen and (max-width: 768px) {
+    .contact-form-container {
+        padding: 10px; /* Reduces padding for smaller screens */
+    }
+}
+
+/* Responsive styling for small screens (max-width: 480px) */
+@media screen and (max-width: 480px) {
+    .contact-form h2 {
+        font-size: 20px; /* Reduces the font size for the heading */
+    }
+    .contact-form {
+        padding: 0px; /* Removes padding inside the form */
+    }
+    .contact-btn {
+        font-size: 16px; /* Reduces the font size for the button */
+    }
+}
+
+/* Footer styling */
+footer {
+    background: #D4AF37; /* Blue background for the footer */
+    padding: 15px 0; /* Vertical padding inside the footer */
+    text-align: center; /* Centers the footer text */
+    font-family: 'Poppins', sans-serif; /* Font for the footer */
+}
+
+/* Footer text styling */
+footer .text span {
+    font-size: 17px; /* Font size for the footer text */
+    font-weight: 400; /* Normal font weight */
+    color: #fff; /* White text color */
+}
+
+/* Styling for links inside the footer */
+footer .text span a {
+    font-weight: 500; /* Semi-bold font weight */
+    color: #9F1239 /* Tomato color for links */
+}
+
+/* Footer link hover effect */
+footer a {
+    color: #9F1239; /* cyn color for the links */
+    font-weight: 700; /* Bold font weight for links */
+}
+
+/* Hover effect for links in the footer */
+footer .text span a:hover {
+    text-decoration: none; /* Removes underline on hover */
+}
+
+/* Scroll-to-top button styling */
+.scroll-button a {
+    position: fixed; /* Fixed position at the bottom-right corner */
+    bottom: 20px; /* 20px from the bottom */
+    right: 20px; /* 20px from the right */
+    color: #fff; /* White text color */
+    background: #D4AF37; /* Blue background */
+    padding: 7px 12px; /* Padding inside the button */
+    font-size: 18px; /* Font size */
+    border-radius: 6px; /* Rounded corners for the button */
+    box-shadow: rgba(0,0,0,0.15); /* Shadow for the button */
+    display: none; /* Hidden by default */
+}
+
+
+
+
+
+
+ /* Importing Google Font Poppins with multiple font weights for typography */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+/* Responsive Design */
+
+/* Media Query for screens with a max width of 1200px (desktops, large tablets) */
+@media screen and (max-width: 1200px) {
+    /* Stacks the content vertically and centers it */
+    .main-container {
+        flex-direction: column; /* Stack image and content vertically */
+        text-align: center; /* Center content */
+    }
+
+    /* Adjusts the image size for smaller screens */
+    .main-container .image {
+        width: 300px; /* Adjust image width */
+        height: 300px; /* Adjust image height */
+        margin: 20px auto; /* Centers the image */
+        left: 0; /* Resets any previous left positioning */
+        top: 0; /* Resets any previous top positioning */
+    }
+
+    /* Makes the content area occupy more width and centers it */
+    .main-container .content {
+        width: 80%; /* Occupy 80% of the screen width */
+        margin: 20px auto; /* Centers the content horizontally */
+        text-align: center; /* Centers the text */
+    }
+
+    /* Button width adjustment for smaller screens */
+    .content button {
+        width: 80%; /* Increases button width */
+    }
+
+    /* Changes layout for the about section to column (stacked vertically) */
+    .about .about-details {
+        flex-direction: column; /* Stack the content vertically */
+        align-items: center; /* Centers items in the column */
+    }
+
+    /* Adjusts the width and alignment of the about section elements */
+    .about .about-details .left,
+    .about-details .right {
+        width: 90%; /* Takes up 90% of the screen width */
+        margin-bottom: 20px; /* Adds space between the sections */
+        text-align: center; /* Centers the text */
+    }
+
+    /* Adjusts the size of the image in the about section */
+    .about .left img {
+        width: 300px; /* Sets the image width */
+        height: 300px; /* Sets the image height */
+    }
+
+
+    /* Adjusts the project section layout for smaller screens */
+    .project .boxes .box {
+        flex: 1 1 calc(50% - 20px); /* Two boxes per row */
+        max-width: calc(50% - 20px); /* Ensures boxes do not exceed half the screen width */
+    }
+
+    /* Adjusts the contact section layout */
+    .contact .text {
+        width: 90%; /* Takes up 90% of the screen width */
+    }
+
+    /* Adjusts the contact form container width */
+    .contact-form-container {
+        width: 90%; /* Takes up 90% of the screen width */
+        margin: 0 auto; /* Centers the form container */
+    }
+}
+
+/* Media Query for screens with a max width of 768px (tablets, smaller desktops) */
+@media screen and (max-width: 768px) {
+    /* Hides the desktop navigation links on smaller screens */
+    .nav-container .links {
+        display: none; /* Hides the navigation links */
+    }
+
+    /* Makes the hamburger menu visible on smaller screens */
+    .hamburg {
+        opacity: 1; /* Makes the hamburger menu visible */
+        pointer-events: auto; /* Enables interaction with the hamburger menu */
+    }
+
+    /* Adjusts the project section to one box per row */
+    .project .boxes .box {
+        flex: 1 1 calc(100% - 20px); /* One box per row */
+        max-width: calc(100% - 20px); /* Ensures each box takes the full width */
+    }
+
+    /* Adjusts padding inside the contact form container */
+    .contact-form-container {
+        padding: 10px; /* Reduces padding inside the form container */
+    }
+}
+
+/* Media Query for screens with a max width of 480px (small mobile devices) */
+@media screen and (max-width: 480px) {
+    /* Adjusts the logo font size for smaller screens */
+    .logo {
+        font-size: 1.5rem; /* Reduces font size for logo */
+    }
+
+    /* Adjusts the heading font size in the contact form */
+    .contact-form h2 {
+        font-size: 20px; /* Reduces font size of the heading */
+    }
+
+    /* Removes padding in the contact form */
+    .contact-form {
+        padding: 0px; /* No padding */
+    }
+
+    /* Adjusts the font size of the submit button */
+    .contact-btn {
+        font-size: 16px; /* Reduces font size of the button */
+    }
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .skills .skills-details {
+        flex-direction: column;
+        align-items: center;
+    }
+    .skills-details .boxes {
+        width: 80%;
+    }
+    .skills-details .box {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .skills-details .experience .num {
+        font-size: 50px;
+    }
+    .skills-details .experience .exp {
+        font-size: 14px;
+    }
+    .skills-details .boxes {
+        width: 100%;
+    }
+    .skills-details .box {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .skills .title span {
+        font-size: 22px;
+    }
+    .skills-details .experience .num {
+        font-size: 40px;
+    }
+    .skills-details .experience .exp {
+        font-size: 12px;
+    }
+    .skills-details .box {
+        width: 100%;
+    }
+}
+
+
+/* Added static portfolio sections */
+.education-details,.certificate-card,.contact-links{width:100%}
+.education-card,.certificate-card{display:flex;gap:28px;align-items:center;background:#111;border:1px solid #333;border-radius:14px;padding:28px;box-shadow:0 0 25px rgba(212,175,98,.08)}
+.education-card .icon,.certificate-card .icon{min-width:70px;height:70px;border-radius:50%;display:grid;place-items:center;border:1px solid #d4af62;color:#d4af62;font-size:28px}
+.education-card .topic,.certificate-card .topic{font-size:25px;font-weight:600;color:#d4af62;margin-bottom:10px}
+.education-card p,.certificate-card p{font-size:15px;color:#ddd;line-height:1.8;margin:0}
+.education-meta,.certificate-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:15px}
+.education-meta span,.certificate-meta span{font-size:13px;color:#d4af62;border:1px solid #4b3b20;border-radius:20px;padding:6px 12px}
+.project-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:10px 15px;border:1px solid #d4af62;border-radius:8px;color:#d4af62;font-size:13px;font-weight:600;transition:.25s}
+.project-link:hover{background:#d4af62;color:#080808;box-shadow:0 0 18px rgba(212,175,98,.25)}
+.contact-links{display:flex;flex-direction:column;gap:14px;margin-top:25px}
+.contact-links a{display:flex;align-items:center;gap:15px;padding:18px 20px;border:1px solid #333;border-radius:10px;background:#111;color:#eee;transition:.25s}
+.contact-links a:hover{border-color:#d4af62;transform:translateX(5px)}
+.contact-links i{color:#d4af62;font-size:22px;width:28px}
+.contact-links span{font-weight:600}
+.contact-links b{margin-left:auto;color:#d4af62;font-weight:500}
+@media(max-width:768px){
+ .education-card,.certificate-card{align-items:flex-start;flex-direction:column}
+ .contact-links b{margin-left:0}
+ .contact-links a{flex-wrap:wrap}
+}
+
+/* ===== FINAL POLISH: NAVBAR + EDUCATION/CERTIFICATE + PROJECT ALIGNMENT ===== */
+
+/* Restore the original visible desktop navigation */
+nav{
+    width:100%;
+    height:10vh;
+    min-height:72px;
+    position:sticky;
+    top:0;
+    z-index:9999;
+    background:rgba(0,0,0,.92);
+    backdrop-filter:blur(8px);
+}
+nav .nav-container{
+    width:100%;
+    max-width:1400px;
+    height:100%;
+    margin:auto;
+    padding:0 35px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+nav .nav-container .links{
+    display:flex;
+    align-items:center;
+    margin-top:0;
+}
+nav .nav-container .links .link{
+    margin:0;
+}
+nav .nav-container .links a{
+    display:block;
+    font-size:1.08rem;
+    margin:0 14px;
+    margin-top:0;
+    white-space:nowrap;
+}
+nav .logo{
+    flex-shrink:0;
+}
+nav .humburg{
+    display:none;
+}
+
+/* Keep Education and Certificate visually compact and consistently aligned */
+section.education,
+section.certificate{
+    padding-top:65px;
+    padding-bottom:30px;
+}
+section.education .content,
+section.certificate .content{
+    max-width:1100px;
+    margin:0 auto;
+}
+section.education .title,
+section.certificate .title{
+    margin-bottom:25px;
+}
+.education-card,
+.certificate-card{
+    width:100%;
+    min-height:150px;
+    padding:24px 28px;
+    align-items:center;
+}
+.education-card .topic,
+.certificate-card .topic{
+    margin-bottom:7px;
+}
+.education-card p,
+.certificate-card p{
+    margin:0;
+}
+section.certificate{
+    padding-top:25px;
+}
+
+/* Project cards become equal-height columns and all Drive buttons sit at the bottom */
+.project .boxes{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:stretch;
+    gap:28px;
+}
+.project .boxes .box{
+    display:flex;
+    flex-direction:column;
+    flex:1 1 calc(33.333% - 20px);
+    max-width:calc(33.333% - 20px);
+    min-height:470px;
+    height:auto;
+}
+.project .boxes .box p{
+    flex:1;
+}
+.project .boxes .box .project-link{
+    margin-top:auto;
+    align-self:stretch;
+    justify-content:center;
+    min-height:48px;
+    width:100%;
+}
+
+/* Mobile navigation remains the same original hamburger behavior */
+@media screen and (max-width:768px){
+    nav{
+        height:70px;
+    }
+    nav .nav-container{
+        padding:0 20px;
+    }
+    nav .nav-container .links{
+        display:none;
+    }
+    nav .humburg{
+        display:block;
+        opacity:1;
+        pointer-events:auto;
+        position:static;
+    }
+    section.education,
+    section.certificate{
+        padding-top:55px;
+        padding-bottom:20px;
+    }
+    section.certificate{
+        padding-top:20px;
+    }
+    .education-card,
+    .certificate-card{
+        padding:22px;
+    }
+    .project .boxes{
+        gap:20px;
+    }
+    .project .boxes .box{
+        flex:1 1 100%;
+        max-width:100%;
+        min-height:0;
+    }
+}
+
+
+
+/* =====================================================
+   EDUCATION & CERTIFICATIONS
+===================================================== */
+
+.education-certificate {
+    padding: 80px 0;
+}
+
+.education-certificate .content {
+    width: 80%;
+    margin: auto;
+}
+
+
+/* Section Title */
+
+.education-certificate .title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+
+/* Two Cards - LEFT & RIGHT */
+
+.education-certificate-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 35px;
+}
+
+
+/* =====================================================
+   EDUCATION + CERTIFICATE CARDS
+===================================================== */
+
+.education-card,
+.certificate-card {
+
+    width: 50%;
+    min-height: 250px;
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 25px;
+
+    padding: 32px;
+
+    box-sizing: border-box;
+
+    border-radius: 16px;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    transition: all 0.4s ease;
+}
+
+
+/* Hover */
+
+.education-card:hover,
+.certificate-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #d4af37;
+
+    box-shadow:
+        0 12px 35px rgba(212, 175, 55, 0.15);
+}
+
+
+/* =====================================================
+   ICON
+===================================================== */
+
+.card-icon {
+
+    width: 65px;
+    min-width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(212, 175, 55, 0.10);
+
+    border: 1px solid rgba(212, 175, 55, 0.35);
+
+    color: #d4af37;
+
+    font-size: 26px;
+
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   CONTENT
+===================================================== */
+
+.card-content {
+    flex: 1;
+    text-align: left;
+}
+
+
+/* Education / Certification */
+
+.card-heading {
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    color: #d4af37;
+
+    margin-bottom: 8px;
+}
+
+
+/* Main Heading */
+
+.card-content .topic {
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    color: #ffffff;
+
+    margin-bottom: 12px;
+}
+
+
+/* Description */
+
+.card-content p {
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    color: #cccccc;
+
+    margin-bottom: 20px;
+}
+
+
+/* =====================================================
+   DETAILS
+===================================================== */
+
+.card-meta {
+
+    display: flex;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+
+.card-meta div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+    padding: 8px 13px;
+
+    border-radius: 7px;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+
+.card-meta strong {
+
+    font-size: 10px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.7px;
+
+    color: #999999;
+}
+
+
+.card-meta span {
+
+    font-size: 13px;
+
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   TABLET / MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .education-certificate .content {
+        width: 90%;
+    }
+
+    .education-certificate-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .education-card,
+    .certificate-card {
+        width: 100%;
+        min-height: auto;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .education-card,
+    .certificate-card {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .card-icon {
+        width: 55px;
+        min-width: 55px;
+        height: 55px;
+        font-size: 22px;
+    }
+
+    .card-content .topic {
+        font-size: 18px;
+    }
+
+}
+
+
+
+/* =========================================
+   PROJECT BOX
+========================================= */
+
+.project .boxes .box {
+    transition: all 0.4s ease;
+}
+
+
+/* =========================================
+   GOOGLE DRIVE LINK - NORMAL
+========================================= */
+
+.project .project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 18px;
+
+    color: #d4af37;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+
+/* =========================================
+   WHEN HOVERING ANYWHERE ON PROJECT BOX
+========================================= */
+
+.project .boxes .box:hover .project-link {
+
+    color: #ffffff;
+
+    background: rgba(212, 175, 55, 0.15);
+
+    border: 1px solid #d4af37;
+
+    padding: 8px 14px;
+
+    border-radius: 6px;
+
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   ARROW WHEN PROJECT BOX IS HOVERED
+========================================= */
+
+.project .boxes .box:hover .project-link i {
+
+    transform: translate(4px, -3px);
+
+}
+
+
+/* Arrow animation */
+
+.project .project-link i {
+
+    transition: transform 0.3s ease;
+
+}

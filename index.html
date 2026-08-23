@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- AOS Animation -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@next/dist/aos.css">
+
+    <title>CK Portfolio</title>
+</head>
+
+<body>
+
+    <!-- =====================================================
+         NAVIGATION BAR
+    ====================================================== -->
+
+    <nav>
+
+        <div class="nav-container">
+
+            <!-- Logo -->
+            <div class="logo"
+                data-aos="zoom-in"
+                data-aos-duration="1100">
+
+                Chanchal <span>Kamble</span>
+
+            </div>
+
+
+            <!-- Desktop Navigation -->
+            <div class="links">
+
+                <div class="link"
+                    data-aos="fade-up"
+                    data-aos-duration="1100"
+                    data-aos-delay="100">
+                    <a href="#home">Home</a>
+                </div>
+
+                <div class="link"
+                    data-aos="fade-up"
+                    data-aos-duration="1100"
+                    data-aos-delay="200">
+                    <a href="#about">About</a>
+                </div>
+
+                <div class="link"
+                    data-aos="fade-up"
+                    data-aos-duration="1100"
+                    data-aos-delay="300">
+                    <a href="#skills">Skills</a>
+                </div>
+
+                <div class="link"
+                    data-aos="fade-up"
+                    data-aos-duration="1100"
+                    data-aos-delay="400">
+                    <a href="#education">Education</a>
+                </div>
+
+                <div class="link"
+                    data-aos="fade-up"
+                    data-aos-duration="1100"
+                    data-aos-delay="500">
+                    <a href="#project">Project</a>
+                </div>
+
+                <div class="link"
+                    data-aos="fade-up"
+                    data-aos-duration="1100"
+                    data-aos-delay="600">
+                    <a href="#contact">Contact</a>
+                </div>
+
+            </div>
+
+
+            <!-- Hamburger -->
+            <i class="fa-solid fa-bars humburg"
+                onclick="hamburg()"
+                aria-label="Open Menu">
+            </i>
+
+        </div>
+
+
+        <!-- Mobile Dropdown -->
+        <div class="dropdown">
+
+            <div class="links">
+
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#project">Projects</a>
+                <a href="#contact">Contact</a>
+
+                <i class="fa-solid fa-xmark cancel"
+                    onclick="cancel()"
+                    aria-label="Close Menu">
+                </i>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =====================================================
+         HOME SECTION
+    ====================================================== -->
+
+    <section id="home">
+
+        <div class="main-container">
+
+            <!-- Image -->
+            <div class="image"
+                data-aos="zoom-in"
+                data-aos-duration="2500">
+
+                <img src="/img/my img.jpg"
+                    alt="Chanchal Kamble">
+
+            </div>
+
+
+            <!-- Main Content -->
+            <div class="content">
+
+                <h1
+                    data-aos="fade-left"
+                    data-aos-duration="1100"
+                    data-aos-delay="700">
+
+                    Hey, I'm <span>Chanchal</span>
+
+                </h1>
+
+
+                <!-- Typewriter -->
+                <div class="typewriter"
+                    data-aos="fade-right"
+                    data-aos-duration="1100"
+                    data-aos-delay="900">
+
+                    I am
+                    <span class="typewriter-text"></span>
+                    <label>|</label>
+
+                </div>
+
+
+                <!-- Introduction -->
+                <p
+                    data-aos="flip-up"
+                    data-aos-duration="1100"
+                    data-aos-delay="1100">
+
+                    I am a GRC Analyst, passionate about helping organizations
+                    strengthen their cybersecurity, manage risks, and maintain
+                    regulatory compliance. I work with security frameworks such
+                    as ISO 27001 and NIST CSF to identify risks, assess security
+                    controls, and support effective governance. With a strong
+                    foundation in information security and risk management,
+                    I aim to help organizations protect their information assets,
+                    improve security practices, and maintain compliance.
+
+                </p>
+
+
+                <!-- Social Links -->
+                <div class="social-links">
+
+                    <a target="_blank"
+                        href=""
+                        data-aos="zoom-out"
+                        data-aos-duration="1100"
+                        data-aos-delay="1300">
+
+                        <i class="fa-brands fa-github"></i>
+
+                    </a>
+
+
+                    <a target="_blank"
+                        href="https://www.facebook.com/profile.php?id=100077029442776&mibextid=ZbWKwL"
+                        data-aos="fade-up"
+                        data-aos-duration="1100"
+                        data-aos-delay="1400">
+
+                        <i class="fa-brands fa-facebook"></i>
+
+                    </a>
+
+
+                    <a href="#"
+                        data-aos="fade-up"
+                        data-aos-duration="1100"
+                        data-aos-delay="1500">
+
+                        <i class="fa-brands fa-twitter"></i>
+
+                    </a>
+
+
+                    <a target="_blank"
+                        href="https://www.linkedin.com/in/chanchal28/"
+                        data-aos="fade-up"
+                        data-aos-duration="1100"
+                        data-aos-delay="1600">
+
+                        <i class="fa-brands fa-linkedin"></i>
+
+                    </a>
+
+                </div>
+
+
+                <!-- Resume Button -->
+                <div class="btn"
+                    data-aos="zoom-in-left"
+                    data-aos-duration="1100"
+                    data-aos-delay="1700">
+
+                    <button>
+
+                        <a href="/img/Chanchal_Kamble_GRC_Resume-1.pdf"
+                            download="Chanchal_Kamble_GRC_Resume.pdf">
+                        </a>
+
+                        Hire Me
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         ABOUT SECTION
+    ====================================================== -->
+
+    <section class="about" id="about">
+
+        <div class="content">
+
+            <!-- Title -->
+            <div class="title"
+                data-aos="fade-up"
+                data-aos-duration="1100">
+
+                <span>About Me</span>
+
+            </div>
+
+
+            <div class="about-details">
+
+                <!-- Image -->
+                <div class="left"
+                    data-aos="fade-right"
+                    data-aos-duration="1100"
+                    data-aos-delay="100">
+
+                    <img src="/img/my img.jpg"
+                        alt="Chanchal Kamble">
+
+                </div>
+
+
+                <!-- Right Content -->
+                <div class="right">
+
+                    <p class="about-text"
+                        data-aos="fade-left"
+                        data-aos-duration="1100"
+                        data-aos-delay="200">
+
+                        I am <span>Chanchal Kamble</span>, an
+                        <span>Aspiring GRC Analyst</span>.
+
+                        I am building practical knowledge in Governance,
+                        Risk, and Compliance, with a focus on information
+                        security, risk management, and cybersecurity frameworks.
+
+                        I have completed projects based on
+                        <span>ISO/IEC 27001</span> and
+                        <span>NIST CSF</span>, where I worked on risk assessment,
+                        security controls, compliance requirements, and
+                        information security practices.
+
+                        My ultimate goal is to become a skilled
+                        <span>GRC Analyst</span> who can help organizations
+                        identify and manage risks, maintain compliance,
+                        and strengthen their overall information security posture.
+
+                    </p>
+
+
+                    <!-- Experience -->
+                    <div class="exp-area">
+
+                        <p class="exp"
+                            data-aos="fade-up"
+                            data-aos-duration="1100"
+                            data-aos-delay="300">
+
+                            Experience:
+                            <span>Freshers</span>
+
+                        </p>
+
+
+                        <p class="exp"
+                            data-aos="fade-up"
+                            data-aos-duration="1100"
+                            data-aos-delay="400">
+
+                            Speciality:
+                            <span>GRC & Information Security</span>
+
+                        </p>
+
+
+                        <p class="exp"
+                            data-aos="fade-up"
+                            data-aos-duration="1100"
+                            data-aos-delay="500">
+
+                            Address:
+                            <span>Wardha, India</span>
+
+                        </p>
+
+
+                        <p class="exp"
+                            data-aos="fade-up"
+                            data-aos-duration="1100"
+                            data-aos-delay="600">
+
+                            Email:
+                            <span>kamblechanchal98@gmail.com</span>
+
+                        </p>
+
+
+                        <p class="exp"
+                            data-aos="fade-up"
+                            data-aos-duration="1100"
+                            data-aos-delay="700">
+
+                            Phone:
+                            <span>93XXXXXXXX</span>
+
+                        </p>
+
+
+                        <p class="exp"
+                            data-aos="fade-up"
+                            data-aos-duration="1100"
+                            data-aos-delay="800">
+
+                            Freelance:
+                            <span>Available</span>
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- GitHub Button -->
+                    <div class="button"
+                        data-aos="zoom-out"
+                        data-aos-duration="1100"
+                        data-aos-delay="900">
+
+                        <a href="https://github.com/Chanchalkamble"
+                            target="_blank">
+
+                            View All Projects
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         SKILLS SECTION
+    ====================================================== -->
+
+    <section class="skills" id="skills">
+
+        <div class="content">
+
+            <!-- Title -->
+            <div class="title"
+                data-aos="fade-up"
+                data-aos-duration="1100">
+
+                <span>My Skills</span>
+
+            </div>
+
+
+            <div class="skills-details">
+
+                <!-- Text -->
+                <div class="text">
+
+                    <div class="topic"
+                        data-aos="fade-right"
+                        data-aos-duration="1100"
+                        data-aos-delay="100">
+
+                        Skills Reflect Our Knowledge
+
+                    </div>
+
+
+                    <p
+                        data-aos="flip-down"
+                        data-aos-duration="1100"
+                        data-aos-delay="200">
+
+                        Aspiring GRC Analyst with a strong foundation in
+                        Governance, Risk, and Compliance, with knowledge of
+                        ISO/IEC 27001, NIST CSF, risk assessment, information
+                        security policies, security controls, and compliance
+                        requirements.
+
+                        I have created sample GRC projects based on hypothetical
+                        organizations to demonstrate my understanding of risk
+                        assessment, risk registers, security policies, and
+                        cybersecurity frameworks.
+
+                        Eager to apply my knowledge and build practical
+                        experience in information security, risk management,
+                        and compliance.
+
+                    </p>
+
+
+                    <!-- Project Counter -->
+                    <div class="experience"
+                        data-aos="zoom-in"
+                        data-aos-duration="1100"
+                        data-aos-delay="300">
+
+                        <div class="num">
+                            2+
+                        </div>
+
+                        <div class="exp">
+
+                            GRC
+                            <br>
+                            Projects Completed
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Skill Boxes -->
+                <div class="boxes">
+
+
+                    <div class="box"
+                        data-aos="zoom-in"
+                        data-aos-duration="1100"
+                        data-aos-delay="400">
+
+                        <div class="topic">
+                            GRC
+                        </div>
+
+                        <div class="per">
+                            65%
+                        </div>
+
+                    </div>
+
+
+                    <div class="box"
+                        data-aos="zoom-in"
+                        data-aos-duration="1100"
+                        data-aos-delay="500">
+
+                        <div class="topic">
+                            ISO 27001
+                        </div>
+
+                        <div class="per">
+                            70%
+                        </div>
+
+                    </div>
+
+
+                    <div class="box"
+                        data-aos="zoom-in"
+                        data-aos-duration="1100"
+                        data-aos-delay="600">
+
+                        <div class="topic">
+                            NIST CSF
+                        </div>
+
+                        <div class="per">
+                            65%
+                        </div>
+
+                    </div>
+
+
+                    <div class="box"
+                        data-aos="zoom-in"
+                        data-aos-duration="1100"
+                        data-aos-delay="700">
+
+                        <div class="topic">
+                            Risk Assessment
+                        </div>
+
+                        <div class="per">
+                            70%
+                        </div>
+
+                    </div>
+
+
+                    <div class="box"
+                        data-aos="zoom-in"
+                        data-aos-duration="1100"
+                        data-aos-delay="800">
+
+                        <div class="topic">
+                            Compliance
+                        </div>
+
+                        <div class="per">
+                            60%
+                        </div>
+
+                    </div>
+
+
+                    <div class="box"
+                        data-aos="zoom-in"
+                        data-aos-duration="1100"
+                        data-aos-delay="900">
+
+                        <div class="topic">
+                            Information Security
+                        </div>
+
+                        <div class="per">
+                            65%
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         EDUCATION & CERTIFICATIONS
+    ====================================================== -->
+
+    <section class="education-certificate"
+        id="education">
+
+        <div class="content">
+
+
+            <!-- Section Title -->
+
+            <div class="title"
+                data-aos="fade-up"
+                data-aos-duration="1100">
+
+                <span>
+                    Education & Certifications
+                </span>
+
+            </div>
+
+
+
+            <!-- LEFT + RIGHT CARDS -->
+
+            <div class="education-certificate-container">
+
+
+                <!-- =================================================
+                     EDUCATION - LEFT
+                ================================================== -->
+
+                <div class="education-card"
+                    data-aos="fade-right"
+                    data-aos-duration="1100">
+
+
+                    <!-- Icon -->
+
+                    <div class="card-icon">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </div>
+
+
+
+                    <!-- Content -->
+
+                    <div class="card-content">
+
+                        <div class="card-heading">
+
+                            Education
+
+                        </div>
+
+
+                        <div class="topic">
+
+                            B.Tech — Computer Engineering
+
+                        </div>
+
+
+                        <p>
+
+                            Graduated in 2025 with a strong foundation
+                            in computer engineering, information security
+                            and cybersecurity concepts.
+
+                        </p>
+
+
+                        <div class="card-meta">
+
+
+                            <div>
+
+                                <strong>
+                                    Year
+                                </strong>
+
+                                <span>
+                                    2025
+                                </span>
+
+                            </div>
+
+
+
+                            <div>
+
+                                <strong>
+                                    CGPA
+                                </strong>
+
+                                <span>
+                                    7.39 / 10
+                                </span>
+
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     CERTIFICATION - RIGHT
+                ================================================== -->
+
+                <div class="certificate-card"
+                    data-aos="fade-left"
+                    data-aos-duration="1100">
+
+
+                    <!-- Icon -->
+
+                    <div class="card-icon">
+
+                        <i class="fa-solid fa-certificate"></i>
+
+                    </div>
+
+
+
+                    <!-- Content -->
+
+                    <div class="card-content">
+
+                        <div class="card-heading">
+
+                            Certification
+
+                        </div>
+
+
+                        <div class="topic">
+
+                            ISO/IEC 27001
+
+                        </div>
+
+
+                        <p>
+
+                            SkillFront credential focused on ISO/IEC 27001
+                            and Information Security Management System
+                            concepts.
+
+                        </p>
+
+
+                        <div class="card-meta">
+
+
+                            <div>
+
+                                <strong>
+                                    Issuer
+                                </strong>
+
+                                <span>
+                                    SkillFront
+                                </span>
+
+                            </div>
+
+
+
+                            <div>
+
+                                <strong>
+                                    Focus
+                                </strong>
+
+                                <span>
+                                    ISMS
+                                </span>
+
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         PROJECTS
+    ====================================================== -->
+
+    <section id="project"
+        class="project">
+
+        <div class="content">
+
+
+            <!-- Title -->
+
+            <div class="title"
+                data-aos="fade-up"
+                data-aos-duration="1100">
+
+                <span>
+                    My Projects
+                </span>
+
+            </div>
+
+
+            <!-- Project Boxes -->
+
+            <div class="boxes">
+
+
+                <!-- Risk Assessment -->
+
+                <div class="box"
+                    data-aos="fade-right"
+                    data-aos-duration="1100"
+                    data-aos-delay="100">
+
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    </div>
+
+
+                    <div class="topic">
+
+                        Risk Assessment & Risk Register
+
+                    </div>
+
+
+                    <p>
+
+                        I created a sample Risk Assessment and Risk Register
+                        for a hypothetical organization.
+
+                        The project involved identifying information security
+                        risks, evaluating likelihood and impact, determining
+                        risk levels, identifying existing controls, and
+                        documenting risk treatment recommendations.
+
+                    </p>
+
+
+                    <a class="project-link"
+                        href="https://drive.google.com/drive/folders/10EuBiVqjfTqD_WGvE4az-zptg3TEFDvd?usp=sharing"
+                        target="_blank"
+                        rel="noopener">
+
+                        View Project on Google Drive
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- ISO 27001 -->
+
+                <div class="box"
+                    data-aos="fade-up"
+                    data-aos-duration="1100"
+                    data-aos-delay="100">
+
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                    </div>
+
+
+                    <div class="topic">
+
+                        ISO/IEC 27001 ISMS
+
+                    </div>
+
+
+                    <p>
+
+                        I created a sample ISO/IEC 27001:2022 ISMS
+                        for a hypothetical IT organization.
+
+                        The project includes organizational context,
+                        interested parties, ISMS scope, information security
+                        policy, asset identification, risk assessment,
+                        risk treatment, and security control documentation.
+
+                    </p>
+
+
+                    <a class="project-link"
+                        href="https://drive.google.com/drive/folders/1igquYQF3FK99gRMPnDf0cnGpZp4DQ8iS?usp=sharing"
+                        target="_blank"
+                        rel="noopener">
+
+                        View Project on Google Drive
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- NIST -->
+
+                <div class="box"
+                    data-aos="fade-left"
+                    data-aos-duration="1100"
+                    data-aos-delay="100">
+
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-user-shield"></i>
+
+                    </div>
+
+
+                    <div class="topic">
+
+                        NIST CSF Cybersecurity Assessment
+
+                    </div>
+
+
+                    <p>
+
+                        I created a sample Cybersecurity Assessment based
+                        on the NIST Cybersecurity Framework (CSF) for a
+                        hypothetical organization.
+
+                        The project focuses on assessing cybersecurity
+                        practices across the NIST CSF functions:
+
+                        Govern, Identify, Protect, Detect, Respond,
+                        and Recover.
+
+                        It also documents identified gaps and improvement
+                        recommendations.
+
+                    </p>
+
+
+                    <a class="project-link"
+                        href="https://drive.google.com/drive/folders/1p81kiGyLt-xMD-BMNBaQnc2cOWov1tNu?usp=sharing"
+                        target="_blank"
+                        rel="noopener">
+
+                        View Project on Google Drive
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CONTACT
+    ====================================================== -->
+
+    <section id="contact"
+        class="contact">
+
+        <div class="content">
+
+
+            <!-- Title -->
+
+            <div class="title"
+                data-aos="fade-up"
+                data-aos-duration="1100">
+
+                <span>
+                    Contact Me
+                </span>
+
+            </div>
+
+
+            <div class="text">
+
+
+                <div
+                    style="margin-top: 10px;"
+                    class="topic"
+                    data-aos="fade-left"
+                    data-aos-duration="1100"
+                    data-aos-delay="100">
+
+                    Have a GRC project or opportunity?
+
+                </div>
+
+
+                <p
+                    data-aos="fade-right"
+                    data-aos-duration="1100"
+                    data-aos-delay="200">
+
+                    For project opportunities, freelance GRC documentation
+                    work, or entry-level opportunities, connect with me
+                    directly through email or LinkedIn.
+
+                    There is no contact form or backend.
+
+                </p>
+
+
+            </div>
+
+
+            <!-- Contact Links -->
+
+            <div class="contact-links">
+
+
+                <!-- Email -->
+
+                <a
+                    href="mailto:kamblechanchal98@gmail.com"
+                    data-aos="fade-up"
+                    data-aos-duration="1100"
+                    data-aos-delay="300">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <span>
+                        Email Me
+                    </span>
+
+                    <b>
+                        kamblechanchal98@gmail.com ↗
+                    </b>
+
+                </a>
+
+
+
+                <!-- LinkedIn -->
+
+                <a
+                    href="https://www.linkedin.com/in/chanchal28/"
+                    target="_blank"
+                    rel="noopener"
+                    data-aos="fade-up"
+                    data-aos-duration="1100"
+                    data-aos-delay="400">
+
+                    <i class="fa-brands fa-linkedin"></i>
+
+                    <span>
+                        LinkedIn
+                    </span>
+
+                    <b>
+                        Connect on LinkedIn ↗
+                    </b>
+
+                </a>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <p>
+
+            © 2026
+
+            <a href="#">
+                Chanchal
+            </a>.
+
+            All rights reserved.
+
+        </p>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         AOS SCRIPT
+    ====================================================== -->
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+
+    <script>
+
+        // Initialize AOS
+
+        AOS.init({
+            offset: 0
+        });
+
+
+
+        // ================= MOBILE MENU =================
+
+        function hamburg() {
+
+            document
+                .querySelector(".dropdown")
+                .classList.add("active");
+
+        }
+
+
+        function cancel() {
+
+            document
+                .querySelector(".dropdown")
+                .classList.remove("active");
+
+        }
+
+
+
+        // ================= RESIZE =================
+
+        window.addEventListener("resize", () => {
+
+            const navbar =
+                document.querySelector(".dropdown");
+
+
+            if (window.innerWidth >= 768) {
+
+                navbar.classList.add("active");
+
+            } else {
+
+                navbar.classList.remove("active");
+
+            }
+
+        });
+
+
+
+        // ================= GITHUB =================
+
+        function show() {
+
+            window.open(
+                "https://github.com/Chanchalkamble",
+                "_blank"
+            );
+
+        }
+
+    </script>
+
+
+    <!-- Custom JavaScript -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
